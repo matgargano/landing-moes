@@ -1,0 +1,27 @@
+{
+  "name": "moes-all-stars-basketball",
+  "version": "1.0.0",
+  "description": "Moe's All Stars Basketball Camp - Premier basketball training and summer camps",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "vite": "^5.0.0",
+    "tailwindcss": "^3.3.6",
+    "postcss": "^8.4.32",
+    "autoprefixer": "^10.4.16"
+  },
+  "keywords": [
+    "basketball",
+    "camp",
+    "training",
+    "youth",
+    "sports",
+    "staten-island"
+  ],
+  "author": "Moe's All Stars Basketball",
+  "license": "MIT"
+}

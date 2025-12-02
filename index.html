@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>moes</title>
+  <script type="module" src="/src/main.js"></script>
+</head>
+<body>
+  <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Moe's All Stars Basketball Camp - Premier basketball training and summer camps in Staten Island, NY. Where young athletes become all stars.">
+    <meta name="keywords" content="basketball camp, youth basketball, Staten Island, basketball training, summer camp, Coach Moe">
+    <title>Moe's All Stars Basketball Camp - Where Young Athletes Become All Stars</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Open+Sans:wght@400;500;600&family=Bebas+Neue&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#3B82F6',
+                        secondary: '#8B5CF6',
+                        accent: '#10B981',
+                        text: '#1F2937'
+                    },
+                    fontFamily: {
+                        'montserrat': ['Montserrat', 'sans-serif'],
+                        'open-sans': ['Open Sans', 'sans-serif'],
+                        'bebas': ['Bebas Neue', 'cursive']
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="font-open-sans bg-white text-text">
+    <!-- Navigation -->
+    <nav class="fixed top-0 w-full bg-white/95 backdrop-blur-sm shadow-sm z-50">
+        <div class="container mx-auto px-4 py-4">
+            <div class="flex justify-between items-center">
+                <div class="flex items-center space-x-2">
+                    <div class="w-10 h-10 bg-primary rounded-full flex items-center justify-center">
+                        <span class="text-white font-bold text-xl">🏀</span>
+                    </div>
+                    <span class="font-montserrat font-bold text-xl text-text">Moe's All Stars</span>
+                </div>
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="#home" class="hover:text-primary transition-colors duration-300">Home</a>
+                    <a href="#about" class="hover:text-primary transition-colors duration-300">About</a>
+                    <a href="#programs" class="hover:text-primary transition-colors duration-300">Programs</a>
+                    <a href="#gallery" class="hover:text-primary transition-colors duration-300">Gallery</a>
+                    <a href="#contact" class="bg-primary text-white px-6 py-2 rounded-full hover:bg-blue-600 transition-colors duration-300">Register Now</a>
+                </div>
+                <div class="md:hidden">
+                    <button class="text-text focus:outline-none">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="relative min-h-screen flex items-center justify-center bg-gradient-to-br from-primary to-secondary overflow-hidden">
+        <div class="absolute inset-0 bg-black/30"></div>
+        <div class="absolute inset-0 bg-gradient-to-r from-primary/20 to-secondary/20"></div>
+        <div class="relative z-10 text-center text-white px-4 max-w-4xl mx-auto">
+            <h1 class="font-montserrat font-bold text-5xl md:text-6xl lg:text-7xl mb-6 leading-tight">
+                Where Young Athletes<br>
+                <span class="text-accent">Become All Stars</span>
+            </h1>
+            <p class="text-xl md:text-2xl mb-8 opacity-90 max-w-2xl mx-auto">
+                Premier basketball training and summer camps in Staten Island, NY. 17+ years of experience developing champions.
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center items-center">
+                <a href="#contact" class="bg-primary text-white px-8 py-4 rounded-full font-semibold text-lg hover:bg-blue-600 transform hover:scale-105 transition-all duration-300 shadow-lg">
+                    Download 2025 Brochure
+                </a>
+                <a href="#gallery" class="border-2 border-white text-white px-8 py-4 rounded-full font-semibold text-lg hover:bg-white hover:text-primary transition-all duration-300">
+                    View Gallery
+                </a>
+            </div>
+        </div>
+        <div class="absolute bottom-8 left-1/2 transform -translate-x-1/2 animate-bounce">
+            <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 14l-7 7m0 0l-7-7m7 7V3"></path>
+            </svg>
+        </div>
+    </section>
+
+    <!-- Stats Bar -->
+    <section class="py-16 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="text-center">
+                    <div class="w-16 h-16 bg-primary rounded-full flex items-center justify-center mx-auto mb-4">
+                        <span class="text-white text-2xl">📅</span>
+                    </div>
+                    <h3 class="font-montserrat font-semibold text-2xl text-text mb-2">17+ Years</h3>
+                    <p class="text-gray-600">Varsity Experience</p>
+                </div>
+                <div class="text-center">
+                    <div class="w-16 h-16 bg-accent rounded-full flex items-center justify-center mx-auto mb-4">
+                        <span class="text-white text-2xl">🏆</span>
+                    </div>
+                    <h3 class="font-montserrat font-semibold text-2xl text-text mb-2">6 Years</h3>
+                    <p class="text-gray-600">Division 1 Coaching</p>
+                </div>
+                <div class="text-center">
+                    <div class="w-16 h-16 bg-secondary rounded-full flex items-center justify-center mx-auto mb-4">
+                        <span class="text-white text-2xl">👥</span>
+                    </div>
+                    <h3 class="font-montserrat font-semibold text-2xl text-text mb-2">All Levels</h3>
+                    <p class="text-gray-600">Welcome Here</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                <div class="order-2 lg:order-1">
+                    <h2 class="font-montserrat font-bold text-4xl md:text-5xl text-text mb-6">About Coach Moe</h2>
+                    <p class="text-lg text-gray-600 mb-6 leading-relaxed">
+                        With over 17 years of varsity basketball experience and 6 years of Division 1 coaching, Coach Moe brings unparalleled expertise to youth basketball development. His passion for the game and commitment to player growth has made Moe's All Stars the premier destination for young athletes in Staten Island.
+                    </p>
+                    <p class="text-lg text-gray-600 mb-6 leading-relaxed">
+                        Coach Moe believes in creating an inclusive environment where female and male basketball players of any skill level can thrive. From beginners learning the fundamentals to advanced players preparing for high school competition, every athlete receives personalized attention and professional instruction.
+                    </p>
+                    <div class="flex flex-wrap gap-4">
+                        <div class="bg-gray-50 px-4 py-2 rounded-full">
+                            <span class="font-semibold text-primary">17+ Years Experience</span>
+                        </div>
+                        <div class="bg-gray-50 px-4 py-2 rounded-full">
+                            <span class="font-semibold text-accent">D1 Coaching</span>
+                        </div>
+                        <div class="bg-gray-50 px-4 py-2 rounded-full">
+                            <span class="font-semibold text-secondary">All Skill Levels</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="order-1 lg:order-2">
+                    <div class="relative">
+                        <div class="w-full h-96 bg-gradient-to-br from-primary to-secondary rounded-2xl shadow-2xl"></div>
+                        <div class="absolute -bottom-6 -right-6 w-32 h-32 bg-accent rounded-full opacity-20"></div>
+                        <div class="absolute -top-6 -left-6 w-24 h-24 bg-secondary rounded-full opacity-20"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Programs Section -->
+    <section id="programs" class="py-20 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="font-montserrat font-bold text-4xl md:text-5xl text-text mb-6">Our Programs</h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+                    Comprehensive basketball training programs designed to develop skills, build confidence, and foster a love for the game.
+                </p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="bg-white rounded-2xl shadow-lg p-8 hover:shadow-xl transition-shadow duration-300">
+                    <div class="w-16 h-16 bg-primary rounded-full flex items-center justify-center mb-6">
+                        <span class="text-white text-2xl">🏕️</span>
+                    </div>
+                    <h3 class="font-montserrat font-semibold text-2xl text-text mb-4">Summer Camp</h3>
+                    <p class="text-gray-600 mb-6 leading-relaxed">
+                        Intensive multi-week program featuring skill development, scrimmages, and character building. Perfect for players looking to make significant improvements during the summer break.
+                    </p>
+                    <a href="#contact" class="inline-flex items-center text-primary font-semibold hover:text-blue-600 transition-colors duration-300">
+                        Learn More 
+                        <svg class="w-4 h-4 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path>
+                        </svg>
+                    </a>
+                </div>
+                <div class="bg-white rounded-2xl shadow-lg p-8 hover:shadow-xl transition-shadow duration-300">
+                    <div class="w-16 h-16 bg-accent rounded-full flex items-center justify-center mb-6">
+                        <span class="text-white text-2xl">⚡</span>
+                    </div>
+                    <h3 class="font-montserrat font-semibold text-2xl text-text mb-4">Skills Clinics</h3>
+                    <p class="text-gray-600 mb-6 leading-relaxed">
+                        Weekend workshops focused on specific skills like shooting, ball handling, defense, and game strategy. Ideal for busy athletes who want targeted improvement.
+                    </p>
+                    <a href="#contact" class="inline-flex items-center text-accent font-semibold hover:text-green-600 transition-colors duration-300">
+                        Learn More 
+                        <svg class="w-4 h-4 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path>
+                        </svg>
+                    </a>
+                </div>
+                <div class="bg-white rounded-2xl shadow-lg p-8 hover:shadow-xl transition-shadow duration-300">
+                    <div class="w-16 h-16 bg-secondary rounded-full flex items-center justify-center mb-6">
+                        <span class="text-white text-2xl">🎯</span>
+                    </div>
+                    <h3 class="font-montserrat font-semibold text-2xl text-text mb-4">Private Training</h3>
+                    <p class="text-gray-600 mb-6 leading-relaxed">
+                        One-on-one coaching sessions tailored to individual needs and goals. Maximum attention and customized training plans for accelerated development.
+                    </p>
+                    <a href="#contact" class="inline-flex items-center text-secondary font-semibold hover:text-purple-600 transition-colors duration-300">
+                        Learn More 
+                        <svg class="w-4 h-4 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quote Section -->
+    <section class="py-20 bg-gradient-to-r from-text to-gray-800 relative overflow-hidden">
+        <div class="absolute inset-0 opacity-5">
+            <svg class="w-full h-full" viewBox="0 0 100 100" fill="currentColor">
+                <circle cx="50" cy="50" r="40" stroke="currentColor" stroke-width="2" fill="none"></circle>
+                <path d="M30 50 L40 40 M40 40 L50 50 M50 50 L60 40 M60 40 L70 50"></path>
+            </svg>
+        </div>
+        <div class="container mx-auto px-4 text-center relative z-10">
+            <blockquote class="font-bebas text-3xl md:text-5xl lg:text-6xl text-white leading-
+</body>
+</html>
